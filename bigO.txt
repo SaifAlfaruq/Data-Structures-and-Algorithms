@@ -1,0 +1,76 @@
+📐 Arti Harfiah Istilah Matematika dalam Big O
+
+O1. Linear (O(n))
+- Asal Kata: Berasal dari kata Latin linea, yang berarti "garis".
+- Arti Harfiah: Sesuatu yang berhubungan dengan atau diwakili oleh garis lurus.
+- Dalam Big O: Hubungan antara ukuran input (n) dan waktu eksekusi adalah garis lurus.
+  Jika Anda menggandakan n, waktu eksekusi juga kurang lebih akan berlipat ganda.
+  Hubungan ini bersifat langsung dan sebanding.
+
+02. Logaritmik (O(log n))
+- Asal Kata: Berasal dari kata Yunani logos (rasio, alasan) dan arithmos (angka).
+- Arti Harfiah: Berkaitan dengan logaritma (pangkat).
+- Logaritma adalah operasi matematika yang menunjukkan pangkat yang harus dipangkatkan pada basis tertentu
+  untuk menghasilkan angka tertentu.
+- Dalam Big O: Waktu eksekusi sangat efisien.
+  Ini berarti bahwa setiap kali ukuran data (n) berlipat ganda (misalnya dari 1.000 menjadi 2.000),
+  waktu yang dibutuhkan hanya bertambah sedikit (hanya satu langkah tambahan).
+  Ini karena setiap langkah algoritma secara efektif "memotong" area pencarian menjadi sebagian kecil
+  (biasanya setengahnya).
+
+03. Kuadratik (O(n^2))
+- Asal Kata: Berasal dari kata Latin quadratum, yang berarti "kotak" atau "bujur sangkar".
+- Arti Harfiah: Sesuatu yang berhubungan dengan angka pangkat dua (kuadrat).
+- Dalam Big O: Waktu eksekusi tumbuh secepat kuadrat dari ukuran input (n).
+  Jika n adalah panjang sisi, n^2 adalah luasnya. Jika n dikalikan 2, waktu dikalikan 2^2 = 4.
+
+04. Eksponensial (O(2^n))
+- Asal Kata: Berasal dari kata Latin exponere, yang berarti "menjelaskan" atau "mengemukakan".
+- Dalam matematika, ini mengacu pada eksponen (pangkat).
+- Arti Harfiah: Tumbuh secara berlipat ganda (pangkat) seiring penambahan jumlah (n).
+- Dalam Big O: Waktu eksekusi meledak dengan cepat.
+  Setiap kali n bertambah satu unit, waktu eksekusi berlipat ganda.
+  Ini adalah tingkat pertumbuhan yang paling lambat dan tidak praktis untuk n yang besar.
+
+05. Konstan (O(1))
+- Arti Harfiah: Tetap konstan (tidak berubah) atau seragam.
+- Dalam Big O: Waktu eksekusi tidak tergantung pada ukuran input (n).
+  Berapapun besarnya data, waktu yang dibutuhkan selalu sama.
+
+06. Dominan
+- Arti Harfiah: Berarti yang paling kuat atau yang paling berpengaruh.
+- Dalam Big O: Ketika sebuah rumus memiliki beberapa istilah (misalnya n^2 dan n),
+  kita hanya melihat istilah dominan (n^2) karena ketika n menjadi sangat besar,
+  istilah dominanlah yang menentukan seberapa cepat total waktu akan tumbuh.
+
+07. O(n log n) - Waktu Log-Linear (atau Linier-Logaritmik)
+- Arti Harfiah: Kombinasi antara Linear dan Logaritmik.
+- Posisi Skala Lebih cepat dari O(n^2) tetapi lebih lambat dari O(n). 
+- Ini adalah pilihan terbaik untuk banyak algoritma pengurutan.
+- Contoh Algoritma Merge Sort (Pengurutan Gabungan) dan Quick Sort (Pengurutan Cepat).
+
+08. O(n^k) atau O(n^3), O(n^4), dst. - Waktu Polinomial.
+- Arti Harfiah: Waktu eksekusi tumbuh secepat fungsi polinomial (pangkat tinggi).
+- Posisi Skala lebih lambat dari O(n^2).
+- Algoritma dengan pangkat yang lebih tinggi (k>2) umumnya tidak disukai dalam praktiknya
+  karena terlalu lambat untuk n yang besar.
+- Contoh Algoritma Perkalian matriks dasar untuk matriks N×N memiliki kompleksitas O(n^3).
+
+09. O(n!) - Waktu Faktorial.
+- Arti Harfiah: Waktu eksekusi tumbuh secepat faktorial dari ukuran input (n).
+- Ini adalah notasi yang paling lambat dan paling tidak efisien di antara semua yang umum.
+- Rumus: !=n×(n−1)×(n−2)×⋯×1.
+- Contoh,"Jika n=5, waktu adalah 5×4×3×2×1=120. Jika n=10, waktu adalah 3.628.800.
+  Kenaikan waktu sangat eksplosif."
+- Contoh Algoritma: Masalah klasik mencari semua kemungkinan urutan (permutations)
+  seperti Traveling Salesman Problem (mencoba semua rute yang mungkin).
+
+Waktu paling efisien :
+1. Constant : O(1)
+2. Logaritmic : O(log n)
+3. Linear : O(n)
+4. Polinomial : O(n log n) - n* log n
+5. Quadratic : O(n^2)
+6. Cubic : O(n^3)
+7. Exponential : O(2^n)
+8. Factorial : O(n!)
